@@ -1,6 +1,7 @@
-# ETF Scanner
+# 大鸡腿网格交易看板 V2.0
 
-一个基于 `Python + Streamlit + SQLite` 的 ETF 网格交易分析系统，用于本地查看 ETF 行情、趋势状态、估值分位和资金分配建议。
+一个基于 `Python + Streamlit + SQLite` 的 ETF 网格交易分析看板
+，用于本地查看 ETF 行情、趋势状态、估值分位和资金分配建议。
 
 本项目开源的是**分析代码与本地看板**，不包含任何第三方原始数据、账号凭证、登录态或投资建议。
 
@@ -14,6 +15,8 @@
 - 本地 SQLite 数据存储
 - 支持通过理杏仁导出 CSV 补充估值数据
 - 支持通过 Tushare 获取 ETF 行情数据
+- <img width="2190" height="1217" alt="ScreenShot_2026-06-18_105841_958" src="https://github.com/user-attachments/assets/1f949425-5904-403d-867e-e0e628a0542d" />
+- <img width="2251" height="1137" alt="ScreenShot_2026-06-18_110138_464" src="https://github.com/user-attachments/assets/65debf0f-ead3-4e31-b8de-33909a5b096a" />
 
 ## 技术栈
 
@@ -26,6 +29,10 @@
 - Tushare
 - AkShare
 - Playwright
+
+## 欢迎加群讨论
+<img width="300" height="300" alt="wechat_qr" src="https://github.com/user-attachments/assets/239ea4da-bbb4-458a-a708-8e11db2dbcad" />
+
 
 ## 目录结构
 
@@ -256,30 +263,7 @@ python .\import_lixinger.py
 
 市场有风险，投资需谨慎。请对自己的交易决策负责。
 
-## 建议的开源配套文件
 
-建议仓库同时包含：
-
-- `README.md`
-- `.gitignore`
-- `.env.example`
-- `LICENSE`
-
-如果你准备正式开源，建议优先选择：
-
-- `MIT`：更宽松，传播更容易
-- `GPL-3.0`：要求衍生作品继续开源
-
-## 发布前检查清单
-
-在推送到 GitHub 前，请再次确认：
-
-- 已删除所有 Token / Cookie / JWT
-- 已删除本地数据库和 CSV
-- 已删除个人二维码和私人信息
-- 已补充 `.gitignore`
-- 已检查 `README.md` 是否与当前代码行为一致
-- 已选择许可证并添加 `LICENSE`
 
 ---
 如果你是项目维护者，建议在正式发布前，把源码中的明文 Token 改为环境变量读取方式，再对外开放仓库。
